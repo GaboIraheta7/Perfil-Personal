@@ -73,7 +73,7 @@ Proyecto backend desarrollado durante la etapa formativa de **Digital Trainee**.
 - Pruebas unitarias con **Mockito**, pruebas de seguridad con **MockMvc** y pruebas de integración transaccionales.
 - Contenerización de aplicación y base de datos mediante **Docker Compose**; documentación y pruebas de endpoints con **Swagger/OpenAPI**.
 
-### 🏘️ Aurre — Plataforma de alquiler de bienes
+### 🏘️  Arre — Plataforma de alquiler de bienes
 **TypeScript · NestJS · Prisma · PostgreSQL · Git/GitHub**
 
 Proyecto académico colaborativo de una plataforma de alquiler de equipos o espacios.
