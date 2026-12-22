@@ -4,7 +4,7 @@
 
 ### 👨‍💻 Desarrollador Backend Jr. | Estudiante de Ingeniería Informática
 
-**Java · Spring Boot · Node.js · APIs REST · PostgreSQL**
+**Java · Spring Boot · APIs REST · SQL Server · PostgreSQL · Angular · TypeScript**
 
 Me interesa construir soluciones de software seguras, mantenibles y orientadas a resolver problemas reales.
 
@@ -17,7 +17,9 @@ Me interesa construir soluciones de software seguras, mantenibles y orientadas a
 
 ## 🙋 Sobre mí
 
-Soy estudiante de **cuarto año de Ingeniería Informática en la Universidad Centroamericana «José Simeón Cañas» (UCA)**, en El Salvador. Mi principal área de interés es el **desarrollo backend**, especialmente el diseño de APIs REST, la lógica de negocio, la seguridad de aplicaciones, la persistencia de datos y las pruebas de software.
+Soy estudiante de **quinto año de Ingeniería Informática en la Universidad Centroamericana «José Simeón Cañas» (UCA)**, en El Salvador. Mi principal área de interés es el **desarrollo backend**, especialmente el diseño de APIs REST, la lógica de negocio, la seguridad de aplicaciones, la persistencia de datos y las pruebas de software.
+
+Actualmente participo en proyectos de automatización empresarial con Spring Boot, SQL Server, Angular y TypeScript, en colaboración con un equipo de desarrollo.
 
 He participado en proyectos académicos y experiencias profesionales de **desarrollo web, móvil y soporte técnico**, trabajando tanto de manera individual como en equipos que utilizan control de versiones y metodologías ágiles. Me caracterizo por el pensamiento analítico, la resolución de problemas, la adaptabilidad y el aprendizaje continuo.
 
@@ -25,16 +27,16 @@ He participado en proyectos académicos y experiencias profesionales de **desarr
 - 🗃️ **Datos:** PostgreSQL, MySQL, SQL Server, MongoDB y Oracle; modelado y acceso a datos con herramientas como JPA/Hibernate y Prisma.
 - 🧪 **Calidad:** pruebas unitarias y de integración con JUnit, Mockito y MockMvc; validación de reglas de negocio y manejo de errores.
 - 🐳 **Herramientas:** Git, GitHub, Docker, Docker Compose, Maven, Linux e IntelliJ IDEA.
-- 🌐 **Otras áreas:** React, Vite, HTML, CSS, JavaScript, Kotlin, Jetpack Compose y WordPress.
+- 🌐 **Otras áreas:** Angular, TypeScript, React, Vite, HTML, CSS, JavaScript, Kotlin, Jetpack Compose y WordPress.
 
 ## 💼 Experiencia
 
 ### 🏦 Pasante de Desarrollo de Software — Especialidad Backend
 **Banco Cuscatlán | Programa Digital Trainee 2026 | Septiembre 2026 – Enero 2027 (periodo del programa)**
 
-- Formación técnica enfocada en desarrollo backend con **Java, Spring Boot y PostgreSQL**.
-- Desarrollo y presentación de **BancaIVA**, una API REST con autenticación JWT, autorización por roles, validaciones y pruebas automatizadas.
-- Programa estructurado en una etapa de formación y otra de desarrollo backend con **Tribu Digital**, acompañamiento de mentoría técnica y trabajo colaborativo.
+- Formación técnica en desarrollo backend, culminando con **BancaIVA**, una API REST con Java, Spring Boot, PostgreSQL, Spring Security, JWT y pruebas automatizadas.
+- Participación en proyectos de automatización en **Tribu Digital**, colaborando con un equipo de desarrollo bajo mentoría técnica.
+- Desarrollo backend con **Spring Boot y SQL Server**, y frontend con **Angular y TypeScript**, aplicando buenas prácticas de desarrollo de software.
 
 ### 🌐 Desarrollo y diseño de sitio web institucional
 **UCA — Departamento de Matemática | Marzo 2026 – Agosto 2026**
@@ -60,7 +62,7 @@ He participado en proyectos académicos y experiencias profesionales de **desarr
 
 ## 🚀 Proyectos destacados
 
-> Estos son algunos de mis proyectos conocidos hasta ahora. Iré agregando más proyectos, demostraciones y enlaces a repositorios conforme estén disponibles.
+> Selección de proyectos académicos y de formación profesional. Iré incorporando nuevos proyectos y enlaces a repositorios conforme estén disponibles.
 
 ### 🏦 BancaIVA — API REST para gestión tributaria
 **Java · Spring Boot · Spring Security · JWT · PostgreSQL · Maven · Docker Compose**
@@ -73,27 +75,7 @@ Proyecto backend desarrollado durante la etapa formativa de **Digital Trainee**.
 - Pruebas unitarias con **Mockito**, pruebas de seguridad con **MockMvc** y pruebas de integración transaccionales.
 - Contenerización de aplicación y base de datos mediante **Docker Compose**; documentación y pruebas de endpoints con **Swagger/OpenAPI**.
 
-### 🐚 SeaShell Calculator — Aplicación móvil de química
-**Kotlin · Jetpack Compose · API REST · Bases de datos**
-
-Aplicación móvil orientada a facilitar cálculos y consultas de química:
-
-- Cálculo de unidades de concentración físicas y químicas.
-- Consulta de masas molares y tabla periódica.
-- Balanceo de ecuaciones químicas.
-- Interfaz desarrollada con **Jetpack Compose**, consumo de API REST e integración de datos.
-- Backend con autenticación, autorización, validaciones y gestión de solicitudes HTTP.
-
-### 🏢 FormCorp — Plataforma web de consultoría y permisos
-**JavaScript · Node.js · Express · React · Vite · API REST**
-
-Sistema web para acompañar procesos de consultoría, permisos y cumplimiento de requisitos relacionados con la apertura de restaurantes.
-
-- API REST con **Node.js y Express**, validación de datos y mecanismos de autenticación y autorización.
-- Frontend desarrollado con **React y Vite**.
-- Integración frontend–backend mediante solicitudes HTTP y gestión de información del proceso.
-
-### 🏘️ Arre — Plataforma de alquiler de bienes
+### 🏘️ Aura Farmers — Plataforma de alquiler de bienes
 **TypeScript · NestJS · Prisma · PostgreSQL · Git/GitHub**
 
 Proyecto académico colaborativo de una plataforma de alquiler de equipos o espacios.
@@ -103,7 +85,19 @@ Proyecto académico colaborativo de una plataforma de alquiler de equipos o espa
 - Implementación de controles de acceso basados en roles, validaciones de solicitudes de reserva y pruebas.
 - Flujo de trabajo colaborativo mediante ramas, *pull requests* y seguimiento de tareas en **Jira**.
 
+### 🚚 RI Desktop — Sistema de gestión de operaciones de transporte
+**Proyecto académico · Análisis y diseño de software · Modelado de datos**
+
+Propuesta de sistema para apoyar la administración de viajes, equipos, pagos y reportes de una operación de transporte.
+
+- Definición de requisitos, roles, permisos y reglas de negocio.
+- Modelado de casos de uso y clases, con atención a la trazabilidad de operaciones.
+- Elaboración de documentación de proyecto, estudio de mercado, gestión de riesgos, cronograma y plan de pruebas.
+- **Estado:** proyecto académico de planificación y diseño; no se presenta como sistema productivo implementado.
+
 ## 🧰 Tecnologías y herramientas
+
+> Tecnologías presentadas como texto para evitar dependencias de servidores externos de imágenes.
 
 <div align="center">
 
@@ -117,7 +111,7 @@ Proyecto académico colaborativo de una plataforma de alquiler de equipos o espa
 
 **Frontend, móvil y CMS**
 
-`React` `Vite` `HTML5` `CSS3` `Jetpack Compose` `WordPress`
+`Angular` `React` `Vite` `HTML5` `CSS3` `Jetpack Compose` `WordPress`
 
 **Bases de datos**
 
@@ -134,8 +128,8 @@ Proyecto académico colaborativo de una plataforma de alquiler de equipos o espa
 - 🥉 **Tercer lugar en la final regional ICPC 2025**, además de certificado de participación.
 - 📘 **Curso de Java enfocado en Backend** — Platzi.
 - 📊 **Curso de Power BI** — Santander Open Academy.
-- 🎓 **Ingeniería Informática** — Universidad Centroamericana "José Simeón Cañas" (UCA), en curso.
-- 🎓 **Bachillerato general** — Colegio Bautista San Salvador, 2008–2022.
+- 🎓 **Ingeniería Informática** — Universidad Centroamericana «José Simeón Cañas» (UCA), quinto año en curso.
+- 🎓 **Bachillerato general** — Colegio Bautista, 2008–2022.
 
 ## 🤝 Habilidades e idiomas
 
@@ -145,9 +139,8 @@ Proyecto académico colaborativo de una plataforma de alquiler de equipos o espa
 
 ## 📫 Contacto
 
-- **GitHub personal:** [@GaboIraheta](https://github.com/GaboIraheta7)
-- **GitHub institucional:** [GaboIraheta](https://github.com/GaboIraheta)
-- **LinkedIn:** [Gabriel Iraheta](https://www.linkedin.com/in/gabriel-iraheta-guardado-70238636a)
+- **GitHub personal:** [@GaboIraheta7](https://github.com/GaboIraheta7)
+- **GitHub institucional:** [@GaboIraheta](https://github.com/GaboIraheta)
 - **Correo:** [gabo7iraheta04@gmail.com](mailto:gabo7iraheta04@gmail.com)
 - **Ubicación:** El Salvador 🇸🇻
 
