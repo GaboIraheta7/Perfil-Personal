@@ -73,6 +73,8 @@ Proyecto backend desarrollado durante la etapa formativa de **Digital Trainee**.
 - Pruebas unitarias con **Mockito**, pruebas de seguridad con **MockMvc** y pruebas de integración transaccionales.
 - Contenerización de aplicación y base de datos mediante **Docker Compose**; documentación y pruebas de endpoints con **Swagger/OpenAPI**.
 
+[Enlace del repositorio BancaIVA.][https://github.com/GaboIraheta7/DigitalTrainee]
+
 ### 🏘️  Arre — Plataforma de alquiler de bienes
 **TypeScript · NestJS · Prisma · PostgreSQL · Git/GitHub**
 
@@ -82,6 +84,8 @@ Proyecto académico colaborativo de una plataforma de alquiler de equipos o espa
 - Modelado de entidades, relaciones y migraciones de base de datos con **Prisma**.
 - Implementación de controles de acceso basados en roles, validaciones de solicitudes de reserva y pruebas.
 - Flujo de trabajo colaborativo mediante ramas, *pull requests* y seguimiento de tareas en **Jira**.
+
+[Enlace del repositorio Arre.][https://github.com/GaboIraheta7/Arre]
 
 ### 🚚 RI Desktop — Sistema de gestión de operaciones de transporte
 **Proyecto académico · Análisis y diseño de software · Modelado de datos**
