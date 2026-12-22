@@ -4,8 +4,6 @@
 
 ### 👨‍💻 Desarrollador Backend Jr. | Estudiante de Ingeniería Informática
 
-**Java · Spring Boot · APIs REST · SQL Server · PostgreSQL · Angular · TypeScript**
-
 Me interesa construir soluciones de software seguras, mantenibles y orientadas a resolver problemas reales.
 
 [GitHub](https://github.com/GaboIraheta7)
@@ -39,7 +37,7 @@ He participado en proyectos académicos y experiencias profesionales de **desarr
 - Desarrollo backend con **Spring Boot y SQL Server**, y frontend con **Angular y TypeScript**, aplicando buenas prácticas de desarrollo de software.
 
 ### 🌐 Desarrollo y diseño de sitio web institucional
-**UCA — Departamento de Matemática | Marzo 2026 – Agosto 2026**
+**UCA | Departamento de Matemática | Marzo 2026 – Agosto 2026**
 
 - Desarrollo de sitio institucional con **WordPress y Divi**.
 - Personalización de interfaces con **CSS**: animaciones, efectos hover y coherencia visual institucional.
@@ -75,7 +73,7 @@ Proyecto backend desarrollado durante la etapa formativa de **Digital Trainee**.
 - Pruebas unitarias con **Mockito**, pruebas de seguridad con **MockMvc** y pruebas de integración transaccionales.
 - Contenerización de aplicación y base de datos mediante **Docker Compose**; documentación y pruebas de endpoints con **Swagger/OpenAPI**.
 
-### 🏘️ Aura Farmers — Plataforma de alquiler de bienes
+### 🏘️ Aurre — Plataforma de alquiler de bienes
 **TypeScript · NestJS · Prisma · PostgreSQL · Git/GitHub**
 
 Proyecto académico colaborativo de una plataforma de alquiler de equipos o espacios.
